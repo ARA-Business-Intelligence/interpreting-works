@@ -3,6 +3,7 @@ title: "Why Language Access Is a Patient Safety Issue"
 pubDate: 2026-10-15
 description: "Communication errors are among the leading causes of preventable harm in US hospitals. Language barriers multiply that risk."
 author: "interpretingWorks"
+image: "/img/blog/why-language-access-is-a-patient-safety-issue.jpg"
 tags: ["Healthcare", "Patient Safety", "Language Access", "Compliance"]
 draft: false
 ---

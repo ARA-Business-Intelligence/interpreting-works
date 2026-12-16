@@ -1,8 +1,9 @@
 ---
-title: "On-Demand Phone and Video Interpreting for Healthcare"
+title: "How to Evaluate On-Demand Phone and Video Interpreting for Healthcare"
 pubDate: 2026-12-07
 description: "How to evaluate on-demand phone and video interpreting for healthcare: qualified interpreters, language coverage, call quality and records."
 author: "interpretingWorks"
+image: "/img/blog/on-demand-phone-and-video-interpreting-for-healthcare.jpg"
 tags: ["OPI", "VRI", "Healthcare", "Language Access"]
 draft: false
 ---
@@ -12,7 +13,7 @@ Most healthcare teams already know when to use phone and when to use video (if n
 
 ## Start With Who Answers
 
-Under Section 1557, covered healthcare organizations must offer a qualified interpreter when interpretation is needed, and the rule limits reliance on family members, minors, and untrained staff. So ask any provider how interpreters are vetted, which credentials they hold, and how they're prepared for healthcare encounters.
+Under Section 1557 of the Affordable Care Act (ACA), covered healthcare organizations must offer a qualified interpreter when interpretation is needed, and the rule limits reliance on family members, minors, and untrained staff. So ask any provider how interpreters are vetted, which credentials they hold, and how they're prepared for healthcare encounters.
 
 ## What to Evaluate
 
