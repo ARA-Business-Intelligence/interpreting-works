@@ -13,6 +13,7 @@ export const GET: APIRoute = async ({ request }) => {
   const staticPages = [
     { loc: `${root}/`,         priority: '1.0', changefreq: 'weekly'  },
     { loc: `${root}/about/`,   priority: '0.8', changefreq: 'monthly' },
+    { loc: `${root}/ai-intelligence-layer/`, priority: '0.8', changefreq: 'monthly' },
     { loc: `${root}/faq/`,     priority: '0.7', changefreq: 'monthly' },
     { loc: `${root}/contact/`, priority: '0.7', changefreq: 'monthly' },
     { loc: `${root}/blog/`,    priority: '0.8', changefreq: 'weekly'  },

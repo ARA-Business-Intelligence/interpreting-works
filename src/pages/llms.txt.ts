@@ -28,6 +28,7 @@ export const GET: APIRoute = async () => {
     '',
     `- [For Organizations](${SITE}/services/organizations/): Scheduling platform for hospitals, courts, schools, and businesses needing on-demand interpreter access`,
     `- [For Language Service Providers](${SITE}/services/language-service-providers/): interpreter management, credentialing, and dispatch tools for agencies`,
+    `- [AI Intelligence Layer](${SITE}/ai-intelligence-layer/): dashboards and a Virtual COO that show agencies what changed, why it changed, and what to do next`,
     '',
     '## Blog Posts',
     '',

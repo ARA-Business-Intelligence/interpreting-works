@@ -1,0 +1,255 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/Icon.astro';
+
+const SITE = 'https://hello.interpreting.works';
+const title = 'AI Intelligence Layer for Agencies | interpretingWorks';
+const description = 'Meet the interpretingWorks AI Intelligence Layer: dashboards and a Virtual COO that show agencies what changed, why it changed, and what to do next.';
+const pageSchema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${SITE}/ai-intelligence-layer/#webpage`,
+    name: title,
+    description,
+  },
+];
+
+const metrics = [
+  { icon: 'clipboard', label: 'Total cases' },
+  { icon: 'check',     label: 'Fulfillment rate' },
+  { icon: 'clock',     label: 'Average duration' },
+  { icon: 'phone',     label: 'Total minutes' },
+  { icon: 'users',     label: 'Active clients' },
+];
+
+const views = [
+  { icon: 'pin',   name: 'Scheduled',   question: 'Are we covering our booked assignments, and where are we falling short?' },
+  { icon: 'phone', name: 'On Demand',   question: 'How are our phone and video calls performing?' },
+  { icon: 'users', name: 'Linguists',   question: 'How is work distributed across our interpreter network?' },
+  { icon: 'link',  name: 'Interagency', question: 'How much do we cover ourselves, and how much do partner agencies cover?' },
+];
+
+const steps = [
+  { q: 'What changed?', a: 'It finds the movement that matters and sets aside the noise.' },
+  { q: 'Where?',        a: 'It narrows it down by service, language, city, client, or partner agency.' },
+  { q: 'Why?',          a: 'It names the main cause and shows the numbers behind it.' },
+  { q: 'What now?',     a: 'It suggests a specific next step.' },
+];
+
+const benefits = [
+  'Spot coverage gaps before a client calls about them',
+  'Recruit where demand is really growing',
+  'See which partners you depend on most',
+  'Walk into client reviews with solid numbers',
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  image="/img/ai-intelligence-layer.jpg"
+  updatedDate="2026-12-30"
+  pageAuthor="interpretingWorks Team"
+  geoRegion="US"
+  geoPlacename="United States"
+  schema={pageSchema}
+  breadcrumbs={[{ name: 'Home', href: `${SITE}/` }, { name: 'AI Intelligence Layer' }]}
+>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="relative overflow-hidden bg-white pt-16 pb-20 lg:pt-24 lg:pb-28">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_60%_55%_at_15%_0%,#FFF0F1_0%,rgba(255,255,255,0)_70%)]" aria-hidden="true"></div>
+      <div class="relative max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="lg:col-span-6">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#DC3C52]/20 bg-[#FFF0F1] px-4 py-2 text-sm font-semibold text-[#DC3C52]">
+            <Icon name="sparkle" class="w-4 h-4" />
+            AI Intelligence Layer
+          </div>
+          <h1 class="text-[40px] sm:text-[56px] font-extrabold leading-[1.02] tracking-[-0.04em] text-[#2F3138] mb-6">
+            Know what changed, why, and what to do next.
+          </h1>
+          <p class="text-lg sm:text-xl text-gray-600 leading-relaxed mb-9">
+            Your agency already creates the data that explains it. Every request, assignment, check-in, and cancellation leaves a record. The AI Intelligence Layer turns those records into decisions.
+          </p>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <a href="/contact/" class="inline-flex items-center justify-center gap-2 rounded-full bg-[#DC3C52] px-7 py-3.5 text-base font-semibold text-white shadow-lg shadow-[#DC3C52]/25 transition-all hover:bg-[#b83044] hover:-translate-y-0.5">
+              Talk to Our Team
+              <Icon name="arrow" class="w-4 h-4" />
+            </a>
+            <a href="#virtual-coo" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#2F3138] bg-white px-7 py-3.5 text-base font-semibold text-[#2F3138] transition-colors hover:bg-[#2F3138] hover:text-white">
+              Meet the Virtual COO
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <figure class="relative overflow-hidden rounded-[2rem] bg-linear-to-b from-[#ED6A65] via-[#F5BEBC] via-45% to-white p-6 sm:p-10 shadow-2xl shadow-[#ED6A65]/15">
+            <div class="relative space-y-4">
+              <p class="ml-auto w-fit max-w-[85%] rounded-3xl rounded-br-md bg-[#2F3138] px-6 py-4 text-white">Why did fulfillment drop this month?</p>
+              <div class="rounded-3xl rounded-bl-md bg-white p-6 sm:p-7 shadow-xl shadow-[#2F3138]/10">
+                <p class="mb-4 flex items-center gap-2 font-bold text-[#2F3138]"><span class="flex h-8 w-8 items-center justify-center rounded-xl bg-[#DC3C52] text-white"><Icon name="sparkle" class="w-4 h-4" /></span>Virtual COO</p>
+                <p class="text-[17px] leading-relaxed text-gray-700">Fulfillment fell three points this month. Most of the drop came from on-site Spanish requests in one city, booked with less than 24 hours' notice.</p>
+                <p class="mt-4 border-t border-gray-100 pt-4 text-[17px] font-semibold leading-relaxed text-[#2F3138]">Recruit two interpreters there and confirm those requests earlier.</p>
+              </div>
+            </div>
+            <figcaption class="relative mt-5 text-sm text-gray-600">Illustrative example, not real client data.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM + WHAT IT IS -->
+    <section class="py-24 bg-gray-50">
+      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-20">
+        <div>
+          <h2 class="text-3xl md:text-[42px] font-bold leading-tight tracking-tight text-[#2F3138] mb-6">It's Monday morning.</h2>
+          <p class="text-lg text-gray-600 leading-relaxed">Fulfillment dropped last week, and you want to know why. Someone exports a spreadsheet. Someone else has a different number. By Thursday you have an answer, and the week is almost over.</p>
+        </div>
+        <div>
+          <h2 class="text-3xl md:text-[42px] font-bold leading-tight tracking-tight text-[#2F3138] mb-6">What is the AI Intelligence Layer?</h2>
+          <p class="text-lg text-gray-600 leading-relaxed mb-5">It's the analytics and AI layer built for interpretingWorks, designed with ARA Technology, a team with hands-on experience running language operations.</p>
+          <p class="text-lg text-gray-600 leading-relaxed">Your platform runs the work. The Intelligence Layer tells you how the work is going, and where to act first.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE DASHBOARD -->
+    <section class="py-24 bg-white">
+      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl md:text-[42px] font-bold leading-tight tracking-tight text-[#2F3138] mb-4">Start with the Executive Dashboard</h2>
+          <p class="text-lg text-gray-600 leading-relaxed">Five numbers, one screen, inside interpretingWorks. No exports, and no debate over whose spreadsheet is right.</p>
+        </div>
+        <ul class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 list-none p-0">
+          {metrics.map(m => (
+            <li class="flex items-center gap-4 rounded-3xl border border-gray-100 bg-white p-6 shadow-sm lg:flex-col lg:items-start">
+              <span class="flex h-11 w-11 flex-none items-center justify-center rounded-2xl bg-[#FFF0F1] text-[#DC3C52]"><Icon name={m.icon} class="w-5 h-5" /></span>
+              <span class="text-lg font-bold text-[#2F3138]">{m.label}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- FOUR VIEWS -->
+    <section class="py-24 bg-gray-50">
+      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl md:text-[42px] font-bold leading-tight tracking-tight text-[#2F3138] mb-4">Go deeper with four new views</h2>
+          <p class="text-lg text-gray-600 leading-relaxed">Launching in January 2027. Each one answers a question you already ask.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          {views.map(v => (
+            <div class="rounded-3xl border border-gray-100 bg-white p-8 shadow-sm">
+              <div class="mb-5 flex items-center gap-4">
+                <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#DC3C52] text-white"><Icon name={v.icon} /></span>
+                <h3 class="text-xl font-bold text-[#2F3138]">{v.name}</h3>
+              </div>
+              <p class="text-lg leading-relaxed text-gray-600">{v.question}</p>
+            </div>
+          ))}
+        </div>
+        <div class="mt-10 grid lg:grid-cols-2 gap-6 lg:gap-12 text-gray-600 text-lg leading-relaxed">
+          <p>Scheduled and on-demand work are measured separately, because a missed court assignment and a missed phone call are different problems.</p>
+          <p>The Interagency view matters more than most agencies expect. If you rely on partners, <a href="/blog/language-access-ecosystem-small-agencies/" class="font-semibold text-[#DC3C52] underline underline-offset-4 hover:text-[#b83044]">your coverage is an ecosystem</a>, and you should be able to see it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIRTUAL COO -->
+    <section id="virtual-coo" class="scroll-mt-24 py-24 bg-white">
+      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+        <div>
+          <h2 class="text-3xl md:text-[42px] font-bold leading-tight tracking-tight text-[#2F3138] mb-6">Meet your Virtual COO</h2>
+          <p class="text-lg text-gray-600 leading-relaxed mb-5">Dashboards show you the number. The Virtual COO helps you understand it.</p>
+          <p class="text-lg text-gray-600 leading-relaxed mb-5">Ask a question in plain language and it works through your operational data the way an experienced operator would.</p>
+          <p class="text-lg text-gray-600 leading-relaxed">And when the data can't support an answer, it says so. Your team makes the decision. The AI gets you there faster.</p>
+        </div>
+        <ol class="list-none p-0">
+          {steps.map((s, i) => (
+            <li class:list={['flex gap-5 py-6', i > 0 && 'border-t border-gray-100', i === 0 && 'lg:pt-0']}>
+              <span class="flex h-10 w-10 flex-none items-center justify-center rounded-full bg-[#FFF0F1] font-bold text-[#DC3C52]">{i + 1}</span>
+              <div>
+                <h3 class="mb-1 text-xl font-bold text-[#2F3138]">{s.q}</h3>
+                <p class="text-lg leading-relaxed text-gray-600">{s.a}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- WHY + DATA -->
+    <section class="py-24 bg-gray-50">
+      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <div class="lg:col-span-7">
+          <h2 class="text-3xl md:text-[42px] font-bold leading-tight tracking-tight text-[#2F3138] mb-6">Why it matters for growing agencies</h2>
+          <p class="text-lg text-gray-600 leading-relaxed mb-7">Large companies have analysts. Most agencies have a busy owner and a spreadsheet. The Intelligence Layer gives you that same clarity without building a data team, so you can:</p>
+          <ul class="space-y-3 list-none p-0">
+            {benefits.map(b => (
+              <li class="flex gap-3 text-lg text-gray-700"><span class="mt-0.5 flex h-6 w-6 flex-none items-center justify-center rounded-full bg-[#FFF0F1] text-[#DC3C52]"><Icon name="check" class="w-3.5 h-3.5" /></span>{b}</li>
+            ))}
+          </ul>
+        </div>
+        <div class="lg:col-span-5 rounded-3xl border border-gray-100 bg-white p-8 shadow-sm">
+          <span class="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#DC3C52] text-white"><Icon name="shield" /></span>
+          <h2 class="mb-3 text-2xl font-bold text-[#2F3138]">Your data stays yours</h2>
+          <p class="text-lg leading-relaxed text-gray-600">Each agency sees only its own data. That separation is enforced in the database itself, not just on the screen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BOTTOM -->
+    <section class="relative overflow-hidden py-24 bg-[#2F3138] text-white text-center">
+      <div class="absolute -top-40 left-1/2 h-80 w-[700px] -translate-x-1/2 rounded-full bg-[#DC3C52]/25 blur-3xl" aria-hidden="true"></div>
+      <div class="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-[42px] font-bold mb-6 leading-tight tracking-tight">See it with your own questions</h2>
+        <p class="text-gray-300 text-lg mb-10 leading-relaxed">What would you ask first about your agency? Talk to our team and we'll show you how the AI Intelligence Layer would answer it.</p>
+        <a href="/contact/" class="inline-flex items-center justify-center gap-2 rounded-full bg-[#DC3C52] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#DC3C52]/30 hover:bg-[#b83044] transition-colors">
+          Talk to Our Team
+          <Icon name="arrow" class="w-4 h-4" />
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#2F3138] text-white border-t border-white/10 pt-16 pb-8">
+    <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
+        <div class="lg:col-span-2">
+          <img src="/img/logo.png" alt="interpretingWorks" class="h-10 w-auto mb-6 brightness-0 invert" width="200" height="64" loading="lazy" />
+          <p class="text-gray-400 text-base max-w-sm leading-relaxed">
+            interpretingWorks by Language Link Corporation. Professional interpreting scheduling for organizations and the LSPs that serve them across the United States.
+          </p>
+        </div>
+        <nav aria-label="Company links">
+          <h2 class="font-semibold text-sm uppercase tracking-wider text-gray-300 mb-5">Company</h2>
+          <ul class="space-y-3 list-none p-0">
+            <li><a href="/about/"     class="text-gray-400 hover:text-white transition-colors text-sm">About Us</a></li>
+            <li><a href="/faq/"       class="text-gray-400 hover:text-white transition-colors text-sm">FAQ</a></li>
+            <li><a href="/blog/" class="text-gray-400 hover:text-white transition-colors text-sm">Resources</a></li>
+            <li><a href="/contact/"   class="text-gray-400 hover:text-white transition-colors text-sm">Contact Us</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Solutions links">
+          <h2 class="font-semibold text-sm uppercase tracking-wider text-gray-300 mb-5">Solutions</h2>
+          <ul class="space-y-3 list-none p-0">
+            <li><a href="/services/organizations/"              class="text-gray-400 hover:text-white transition-colors text-sm">For Organizations</a></li>
+            <li><a href="/services/language-service-providers/" class="text-gray-400 hover:text-white transition-colors text-sm">For LSPs</a></li>
+            <li><a href="/ai-intelligence-layer/" class="text-gray-400 hover:text-white transition-colors text-sm">AI Intelligence Layer</a></li>
+            <li><a href="/#mobile-app"                 class="text-gray-400 hover:text-white transition-colors text-sm">Mobile App</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+        <p>&copy; {new Date().getFullYear()} interpretingWorks · Language Link Corporation. All rights reserved.</p>
+        <p>Serving hospitals, clinics, courts, schools, and businesses across the United States.</p>
+      </div>
+    </div>
+  </footer>
+
+</BaseLayout>
